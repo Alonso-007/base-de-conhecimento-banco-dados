@@ -1,0 +1,403 @@
+[
+  {
+    "nome": "Liquibase",
+    "descricao": "Liquibase é uma ferramenta de gerenciamento de mudanças de banco de dados que permite que desenvolvedores e equipes de DevOps acompanhem, versionem e implementem alterações no esquema do banco de dados de maneira controlada e automatizada.",
+    "caracteristicas": "Versionamento de banco de dados, changelogs, compatibilidade com vários bancos de dados, integração com ferramentas de CI/CD, rollback.",
+    "principais_funcionalidades": [
+      "Versionamento de banco de dados",
+      "Changelogs em XML/YAML/JSON/SQL",
+      "Rollback de alterações",
+      "Integração com ferramentas de CI/CD"
+    ],
+    "data_criacao": "2006",
+    "link_oficial": "https://www.liquibase.org/",
+    "tags": [
+      "gerenciamento de banco de dados",
+      "migrações",
+      "automação",
+      "grátis",
+      "open source"
+    ]
+  },
+  {
+    "nome": "Flyway",
+    "descricao": "Flyway é uma ferramenta de migração de banco de dados focada em simplicidade e robustez, que utiliza scripts de migração SQL versionados.",
+    "caracteristicas": "Suporte a SQL puro, versionamento de migrações, rollback, integração com diversas ferramentas de CI/CD.",
+    "principais_funcionalidades": [
+      "Scripts de migração SQL",
+      "Versionamento de migrações",
+      "Rollback",
+      "Integração com ferramentas de CI/CD"
+    ],
+    "data_criacao": "2010",
+    "link_oficial": "https://flywaydb.org/",
+    "tags": [
+      "migração",
+      "banco de dados",
+      "SQL",
+      "grátis",
+      "open source"
+    ]
+  },
+  {
+    "nome": "Alembic",
+    "descricao": "Alembic é uma ferramenta de migração de banco de dados para aplicações Python que utilizam SQLAlchemy.",
+    "caracteristicas": "Suporte a migrações automáticas e manuais, fácil integração com projetos Python.",
+    "principais_funcionalidades": [
+      "Migrações automáticas",
+      "Migrações manuais",
+      "Integração com SQLAlchemy"
+    ],
+    "data_criacao": "2012",
+    "link_oficial": "https://alembic.sqlalchemy.org/",
+    "tags": [
+      "Python",
+      "SQLAlchemy",
+      "migrações",
+      "grátis",
+      "open source"
+    ]
+  },
+  {
+    "nome": "DbMate",
+    "descricao": "DbMate é uma ferramenta de migração de banco de dados escrita em Go, que é simples de usar e pode ser integrada em qualquer projeto.",
+    "caracteristicas": "Suporte a múltiplos bancos de dados, facilidade de uso, controle de versão de esquemas.",
+    "principais_funcionalidades": [
+      "Suporte a múltiplos bancos de dados",
+      "Fácil de usar",
+      "Controle de versão"
+    ],
+    "data_criacao": "2018",
+    "link_oficial": "https://github.com/amacneil/dbmate",
+    "tags": [
+      "Go",
+      "migração",
+      "banco de dados",
+      "grátis",
+      "open source"
+    ]
+  },
+  {
+    "nome": "Redgate SQL Change Automation",
+    "descricao": "Uma solução comercial que permite automatizar o gerenciamento de mudanças no SQL Server, parte do conjunto de ferramentas da Redgate.",
+    "caracteristicas": "Integração com Visual Studio, suporte a CI/CD, ferramentas de comparação e deploy.",
+    "principais_funcionalidades": [
+      "Automação de mudanças",
+      "Integração com Visual Studio",
+      "Ferramentas de comparação"
+    ],
+    "data_criacao": "2012",
+    "link_oficial": "https://www.red-gate.com/products/sql-development/sql-change-automation/",
+    "tags": [
+      "SQL Server",
+      "automação",
+      "comercial"
+    ]
+  },
+  {
+    "nome": "Sqitch",
+    "descricao": "Sqitch é uma ferramenta de gerenciamento de mudanças de banco de dados que não se baseia em um sistema de versionamento rígido.",
+    "caracteristicas": "Suporte a SQL puro, fácil integração com sistemas de controle de versão, controle de dependências entre migrações.",
+    "principais_funcionalidades": [
+      "Controle de dependências",
+      "Migrações em SQL puro",
+      "Integração com sistemas de controle de versão"
+    ],
+    "data_criacao": "2011",
+    "link_oficial": "https://sqitch.org/",
+    "tags": [
+      "migração",
+      "banco de dados",
+      "SQL",
+      "grátis",
+      "open source"
+    ]
+  },
+  {
+    "nome": "Prisma Migrate",
+    "descricao": "Parte do Prisma, uma ferramenta de ORM para Node.js e TypeScript, que oferece migrações de banco de dados focadas em esquemas.",
+    "caracteristicas": "Integração com Prisma Client, suporte a migrações baseadas em esquemas.",
+    "principais_funcionalidades": [
+      "Migrações automáticas",
+      "Integração com Prisma Client",
+      "Suporte a esquemas"
+    ],
+    "data_criacao": "2020",
+    "link_oficial": "https://www.prisma.io/docs/concepts/components/prisma-migrate",
+    "tags": [
+      "Node.js",
+      "TypeScript",
+      "ORM",
+      "grátis",
+      "open source"
+    ]
+  },
+  {
+    "nome": "DBmaestro",
+    "descricao": "DBmaestro é uma plataforma de DevOps para bancos de dados que fornece controle de versão, automação de pipelines de entrega e segurança.",
+    "caracteristicas": "Suporte a múltiplos bancos de dados, gerenciamento de permissões, integração com ferramentas de CI/CD.",
+    "principais_funcionalidades": [
+      "Controle de versão",
+      "Automação de pipelines",
+      "Gerenciamento de permissões"
+    ],
+    "data_criacao": "2014",
+    "link_oficial": "https://www.dbmaestro.com/",
+    "tags": [
+      "DevOps",
+      "segurança",
+      "automação",
+      "comercial"
+    ]
+  },
+  {
+    "nome": "SchemaSpy",
+    "descricao": "SchemaSpy é uma ferramenta útil para documentação e análise de esquemas de banco de dados, permitindo visualizar a estrutura do banco de dados.",
+    "caracteristicas": "Geração de documentação em HTML, análise de dependências de tabelas, suporte a diversos bancos de dados.",
+    "principais_funcionalidades": [
+      "Geração de documentação",
+      "Análise de dependências",
+      "Suporte a múltiplos bancos de dados"
+    ],
+    "data_criacao": "2009",
+    "link_oficial": "http://schemaspy.org/",
+    "tags": [
+      "documentação",
+      "análise",
+      "banco de dados",
+      "grátis",
+      "open source"
+    ]
+  },
+  {
+    "nome": "MyBatis Migrations",
+    "descricao": "Uma solução de migração para o MyBatis, um framework de persistência para Java, que permite gerenciar alterações em esquemas de banco de dados com scripts SQL.",
+    "caracteristicas": "Suporte a migrações de SQL, controle de versão, integração com o MyBatis.",
+    "principais_funcionalidades": [
+      "Migrações em SQL",
+      "Controle de versão",
+      "Integração com MyBatis"
+    ],
+    "data_criacao": "2014",
+    "link_oficial": "https://mybatis.org/migrations/",
+    "tags": [
+      "Java",
+      "MyBatis",
+      "migração",
+      "grátis",
+      "open source"
+    ]
+  },
+  {
+    "nome": "Django Migrations",
+    "descricao": "Parte do framework Django para desenvolvimento web em Python, que inclui um sistema de migração para gerenciar alterações de banco de dados.",
+    "caracteristicas": "Migrações automáticas com base em modelos Django, fácil reversão de migrações.",
+    "principais_funcionalidades": [
+      "Migrações automáticas",
+      "Reversão de migrações",
+      "Integração com Django ORM"
+    ],
+    "data_criacao": "2005",
+    "link_oficial": "https://docs.djangoproject.com/en/stable/topics/migrations/",
+    "tags": [
+      "Python",
+      "Django",
+      "ORM",
+      "grátis",
+      "open source"
+    ]
+  },
+  {
+    "nome": "Knex.js Migrations",
+    "descricao": "Knex.js é um construtor de consultas SQL para Node.js que também oferece suporte a migrações de banco de dados.",
+    "caracteristicas": "Suporte a múltiplos bancos de dados, interface de linha de comando, fácil integração com Node.js.",
+    "principais_funcionalidades": [
+      "Migrações de banco de dados",
+      "Suporte a múltiplos bancos de dados",
+      "Interface de linha de comando"
+    ],
+    "data_criacao": "2013",
+    "link_oficial": "http://knexjs.org/",
+    "tags": [
+      "Node.js",
+      "JavaScript",
+      "migração",
+      "grátis",
+      "open source"
+    ]
+  },
+  {
+    "nome": "TypeORM",
+    "descricao": "TypeORM é um ORM para TypeScript e JavaScript que inclui um sistema de migração para gerenciar alterações de banco de dados.",
+    "caracteristicas": "Integração com TypeScript, suporte a múltiplos bancos de dados, fácil uso com aplicações Node.js e frontend.",
+    "principais_funcionalidades": [
+      "Migrações de banco de dados",
+      "Suporte a múltiplos bancos de dados",
+      "Integração com TypeScript"
+    ],
+    "data_criacao": "2016",
+    "link_oficial": "https://typeorm.io/",
+    "tags": [
+      "TypeScript",
+      "JavaScript",
+      "ORM",
+      "grátis",
+      "open source"
+    ]
+  },
+  {
+    "nome": "Apache Bigtop",
+    "descricao": "Apache Bigtop é uma ferramenta para construir e gerenciar a pilha de software Hadoop, incluindo suporte a migrações de banco de dados para ambientes de Big Data.",
+    "caracteristicas": "Suporte a ambientes Hadoop, gerenciamento de pacotes, integração com ferramentas de Big Data.",
+    "principais_funcionalidades": [
+      "Gerenciamento de pacotes",
+      "Suporte a Hadoop",
+      "Integração com Big Data"
+    ],
+    "data_criacao": "2013",
+    "link_oficial": "https://bigtop.apache.org/",
+    "tags": [
+      "Big Data",
+      "Hadoop",
+      "gerenciamento",
+      "grátis",
+      "open source"
+    ]
+  },
+  {
+    "nome": "Hibernator",
+    "descricao": "Hibernator é uma ferramenta de migração para Hibernate, um dos mais populares ORM para Java, que fornece suporte a migrações de banco de dados.",
+    "caracteristicas": "Integração com Hibernate, suporte a migrações automáticas e manuais.",
+    "principais_funcionalidades": [
+      "Migrações de banco de dados",
+      "Integração com Hibernate",
+      "Suporte a migrações automáticas"
+    ],
+    "data_criacao": "2009",
+    "link_oficial": "https://github.com/hibernator/hibernator",
+    "tags": [
+      "Java",
+      "Hibernate",
+      "migração",
+      "grátis",
+      "open source"
+    ]
+  },
+  {
+    "nome": "JOOQ Migrations",
+    "descricao": "JOOQ é uma biblioteca para construção de consultas SQL em Java que também oferece suporte a migrações de esquemas de banco de dados.",
+    "caracteristicas": "Suporte a SQL puro, integração com Java, fácil uso em projetos Java.",
+    "principais_funcionalidades": [
+      "Migrações de esquemas",
+      "Suporte a SQL puro",
+      "Integração com Java"
+    ],
+    "data_criacao": "2013",
+    "link_oficial": "https://www.jooq.org/",
+    "tags": [
+      "Java",
+      "SQL",
+      "migração",
+      "grátis",
+      "open source"
+    ]
+  },
+  {
+    "nome": "Grails Database Migration Plugin",
+    "descricao": "Um plugin para o framework Grails que oferece suporte a migrações de banco de dados usando Groovy e SQL.",
+    "caracteristicas": "Integração com Grails, fácil uso com Groovy, suporte a múltiplos bancos de dados.",
+    "principais_funcionalidades": [
+      "Migrações de banco de dados",
+      "Integração com Grails",
+      "Suporte a múltiplos bancos de dados"
+    ],
+    "data_criacao": "2008",
+    "link_oficial": "https://grails-plugins.github.io/grails-database-migration/",
+    "tags": [
+      "Grails",
+      "Groovy",
+      "migração",
+      "grátis",
+      "open source"
+    ]
+  },
+  {
+    "nome": "Flyway Teams",
+    "descricao": "Uma versão premium do Flyway que oferece funcionalidades adicionais para equipes e grandes projetos.",
+    "caracteristicas": "Suporte a múltiplos bancos de dados, controle de versão avançado, ferramentas de colaboração.",
+    "principais_funcionalidades": [
+      "Controle de versão avançado",
+      "Ferramentas de colaboração",
+      "Suporte a múltiplos bancos de dados"
+    ],
+    "data_criacao": "2020",
+    "link_oficial": "https://flywaydb.org/teams",
+    "tags": [
+      "migração",
+      "banco de dados",
+      "equipes",
+      "comercial"
+    ]
+  },
+  {
+    "nome": "DBUp",
+    "descricao": "DBUp é uma ferramenta de migração de banco de dados para .NET que permite escrever migrações em SQL ou C# e as executa de forma transacional.",
+    "caracteristicas": "Migrações baseadas em scripts SQL e C#, suporte a múltiplos bancos de dados, fácil integração com projetos .NET, transacional.",
+    "principais_funcionalidades": [
+      "Migrações em SQL e C#",
+      "Execução transacional",
+      "Suporte a múltiplos bancos de dados",
+      "Fácil integração .NET"
+    ],
+    "data_criacao": "2011",
+    "link_oficial": "https://dbup.github.io/",
+    "tags": [
+      "C#",
+      ".NET",
+      "migração",
+      "SQL Server",
+      "grátis",
+      "open source"
+    ]
+  },
+  {
+    "nome": "Entity Framework Core CLI",
+    "descricao": "O Entity Framework Core CLI é uma ferramenta de linha de comando para gerenciar migrações e interagir com bancos de dados em aplicações .NET usando Entity Framework Core.",
+    "caracteristicas": "Gerenciamento de migrações, integração com projetos .NET, fácil utilização.",
+    "principais_funcionalidades": [
+      "Criação e aplicação de migrações",
+      "Rollback de migrações",
+      "Integração com o Entity Framework Core"
+    ],
+    "data_criacao": "2016",
+    "link_oficial": "https://docs.microsoft.com/en-us/ef/core/cli/",
+    "tags": [
+      ".NET",
+      "Entity Framework",
+      "migração",
+      "grátis",
+      "open source"
+    ]
+  },
+  {
+    "nome": "golang-migrate/migrate",
+    "descricao": "Uma biblioteca de migração de banco de dados para Go, que suporta vários drivers de banco de dados e formatos de migração (SQL, Go).",
+    "caracteristicas": "Suporte a múltiplos drivers de banco de dados, migrações SQL e Go, fácil de usar, CLI e biblioteca.",
+    "principais_funcionalidades": [
+      "Migrações SQL e Go",
+      "Suporte a múltiplos bancos de dados",
+      "Ferramenta de linha de comando (CLI)",
+      "Biblioteca Go"
+    ],
+    "data_criacao": "2015",
+    "link_oficial": "https://github.com/golang-migrate/migrate",
+    "tags": [
+      "Go",
+      "migração",
+      "banco de dados",
+      "CLI",
+      "grátis",
+      "open source"
+    ]
+  }
+]
